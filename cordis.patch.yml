@@ -1,0 +1,16 @@
+# Host half only: one conditional system-prompt section (order 60, between the
+# deployment persona at 0 and PLAN_POLICY at 500).
+#
+# Both config fields default to "off"; the section then evaluates to an empty
+# string and dsh-system-prompt filters it out at render time, so an installed
+# plugin with default config leaves the prompt untouched.
+#
+# Settings surface: the profile entry id is the namespace, and both fields are
+# marked volatile, so the generated form under Settings → Plugins edits them
+# live (writes land in this profile's patch layer).
+#
+# Rollback: remove the `reply-style` insert below (or this whole file if it is
+# mounted through dsh.profile.bundles), then restart the host.
+- insert:
+    - id: dsh-reply-style
+      name: dsh-reply-style
