@@ -21,7 +21,8 @@
     "index.js",
     "client.js",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "dsh": ">=0.2.0"
@@ -34,5 +35,10 @@
       "platform": "web",
       "immediately": true
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-reply-style.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-reply-style#readme"
 }
